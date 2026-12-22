@@ -71,16 +71,3 @@
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Jest](https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white)
-
----
-
-### 📊 GitHub Stats
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Saksham6349&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="Saksham's GitHub Stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Saksham6349&theme=tokyonight&hide_border=true&layout=compact" alt="Top Languages" />
-
-<img src="https://nirzak-streak-stats.vercel.app/?user=Saksham6349&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-
-</div>
