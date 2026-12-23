@@ -29,7 +29,7 @@
 
 | Project | What It Does | Stack | Links |
 |---|---|---|---|
-| **AgriAssist SMS** | Multilingual farmer advisory platform with automated daily SMS & voice calls in 10 Indian languages, live `data.gov.in` mandi rates, crop/soil guidance & dual Farmer/Admin split (`APP_MODE`) | Next.js 15, TypeScript, MongoDB, Upstash Redis, FastAPI, Scikit-Learn, MSG91/Twilio | *Private* |
+| **[AgriAssist SMS](https://github.com/Saksham6349/AgriAssistSMS)** | Multilingual farmer advisory platform with automated daily SMS & voice calls in 10 Indian languages, live `data.gov.in` mandi rates, crop/soil guidance & dual Farmer/Admin split (`APP_MODE`) | Next.js 15, TypeScript, MongoDB, Upstash Redis, FastAPI, Scikit-Learn, MSG91/Twilio | [Repo](https://github.com/Saksham6349/AgriAssistSMS) |
 | **[AutoClip AI](https://github.com/Saksham6349/autoclip-ai)** | Autonomous stream-to-shorts engine with signal processing, local OpenAI Whisper & NVIDIA NVENC 60fps GPU acceleration | Python, Whisper, CUDA/NVENC, Streamlit, Docker | [Repo](https://github.com/Saksham6349/autoclip-ai) |
 | **[Prompt-Injection Benchmark](https://github.com/Saksham6349/prompt-injection-benchmark)** | Standardized indirect prompt-injection benchmark & lightweight 3-layer defense pipeline for tool-using LLM agents | Python, LLM Agents, Security Eval | [Repo](https://github.com/Saksham6349/prompt-injection-benchmark) |
 | **[Resume Roaster](https://github.com/Saksham6349/resume-roaster)** | AI resume analyzer SaaS with a 3-step LLM pipeline, ATS scoring, JD matching, OAuth 2.0 + JWT rotation & Jest/Supertest isolation tests | React 18, Node.js, MongoDB, Groq (Llama 3.3 70B) | [Repo](https://github.com/Saksham6349/resume-roaster) |
