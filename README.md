@@ -2,7 +2,7 @@
 
 # Hi there, I'm Saksham Thakur 👋
 
-**Final-Year B.Tech CSE @ VIT Vellore (CGPA 8.65/10) · Backend & AI Systems Engineer**
+**Final-Year B.Tech CSE @ VIT Vellore · Backend & AI Systems Engineer**
 
 *Building production-grade backend services, LLM/agent security benchmarks, and AI-powered tools.*
 
