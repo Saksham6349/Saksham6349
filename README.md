@@ -21,7 +21,7 @@
 - 📜 **Patent Published** — *EchoSense Acoustic Threat Detection System* (`R-IPR0004166P`, TRL 5).
 - 🏅 **Oracle Certified Professional** — OCI 2025 Generative AI Professional.
 - 🥇 **Top 488 / 10,000+ Teams** — Govt. of India MSME 4.0 Hackathon (Legal-Tech Track).
-- ⚡ **Board Member** — IET Student Chapter, VIT (2025–26).
+- ⚡ **Design Head & Board Member** — IET Student Chapter, VIT (2025–26).
 
 ---
 
@@ -60,6 +60,8 @@
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 
 **AI / ML & DevOps:**
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
@@ -69,3 +71,5 @@
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Jest](https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white)
